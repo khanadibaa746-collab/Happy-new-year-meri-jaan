@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI', cursive;
+  background:linear-gradient(135deg,#ffd6e8,#fff0f5);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  text-align:center;
+  color:#333;
+}
+
+.box{
+  width:320px;
+  background:white;
+  border-radius:25px;
+  padding:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,.15);
+  animation:openBox 1.2s ease forwards;
+}
+
+@keyframes openBox{
+  0%{
+    transform:scaleY(0.1);
+    opacity:0;
+  }
+  60%{
+    transform:scaleY(1.05);
+    opacity:1;
+  }
+  100%{
+    transform:scaleY(1);
+  }
+}
+
+.text{
+  opacity:0;
+  animation:textReveal 1s ease forwards;
+  animation-delay:1.2s;
+}
+
+@keyframes textReveal{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+h1{
+  color:#ff4d88;
+  font-size:26px;
+}
+p{
+  font-size:17px;
+  line-height:1.6;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 26px;
+  border:none;
+  border-radius:25px;
+  background:linear-gradient(45deg,#ff4d88,#ff85a2);
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 10px 20px rgba(255,77,136,0.3);
+}
+button:hover{
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <div class="text">
+    <h1>Happy New Year, mera pyaara babu 💕</h1>
+    <p>
+      Jaise hi yeh box khula,  
+      waise hi dil se ek baat nikal aayi 🥹❤️  
+      Tum ho toh sab kuch aur bhi khoobsurat lagta hai 💫
+    </p>
+    <button onclick="next()">OPEN NEXT 💖</button>
+  </div>
+</div>
+
+<script>
+function next(){
+  document.body.innerHTML = `
+    <div class="box">
+      <div class="text">
+        <h1>Just For You 🫶</h1>
+        <p>
+          Har naye saal mein main bas  
+          ek hi cheez chahta hoon…  
+          tumhara saath, tumhari hasi,  
+          aur hum dono ka pyaar 💞
+        </p>
+        <button onclick="final()">ONE LAST 💌</button>
+      </div>
+    </div>
+  `;
+}
+
+function final(){
+  document.body.innerHTML = `
+    <div class="box">
+      <div class="text">
+        <h1>Always Yours 💖</h1>
+        <p>
+          Chahe saal badle,  
+          chahe waqt badle…  
+          mera pyaar hamesha wahi rahega ❤️
+        </p>
+        <p>— Akshat 💌</p>
+      </div>
+    </div>
+  `;
+}
+</script>
+
+</body>
+</html>
